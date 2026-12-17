@@ -15,3 +15,4 @@ Test your changes before submitting.
 Provide a clear description of your contribution.
 
 Thank you for contributing!
+All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
